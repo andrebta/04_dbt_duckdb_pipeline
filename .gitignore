@@ -14,5 +14,5 @@ wheels/
 # Data Files
 
 data/
-*.ducbdb
+*.duckdb
 logs/
